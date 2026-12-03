@@ -445,7 +445,7 @@
         reg = <0>;
         spi-max-frequency = <2000000>;
         irq-gpios = <&xiao_d 0 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>;
-        cpi = <1200>; // ← ここでCPIを指定（200刻み）
+        cpi = <2400>; // ← ここでCPIを指定（200刻み）
         // automouse-layer = <AML>; /* 自動マウスレイヤーをAMLに設定 */
         evt-type = <INPUT_EV_REL>;
         x-input-code = <INPUT_REL_X>;
