@@ -102,7 +102,7 @@
             input-processors = 
                 <&sensor_rotation>,
                 <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT)>,
-                <&zip_xy_scaler 200 100>, 
+                <&zip_xy_scaler 50 100>,
                 <&zip_scroll_snap>,
                 <&zip_keybind_keys_file>;
             process-next;
@@ -122,7 +122,7 @@
                 <&sensor_rotation>,
                 <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT)>,
                 <&zip_temp_layer AML 100000>,
-                <&zip_xy_scaler 100 100>; // スケーリング（100/100）
+                <&zip_xy_scaler 25 100>; // スケーリング（25/100）
         };
 
         /* ==========================================================
@@ -134,7 +134,7 @@
                 <&sensor_rotation>,
                 <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT)>,
                 <&zip_xy_transform (INPUT_TRANSFORM_Y_INVERT)>,
-                <&zip_xy_scaler 1 30>,
+                <&zip_xy_scaler 1 120>,
                 <&zip_xy_to_scroll_mapper>,
                 <&zip_scroll_snap>,
                 <&zip_xy_scaler 0 1>; 
@@ -149,7 +149,7 @@
                 <&sensor_rotation>,
                 <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT)>,
                 <&zip_xy_transform (INPUT_TRANSFORM_Y_INVERT)>,
-                <&zip_xy_scaler 1 30>,
+                <&zip_xy_scaler 1 120>,
                 <&zip_xy_to_scroll_mapper>,
                 <&zip_scroll_snap>,
                 <&zip_xy_scaler 0 1>; 
@@ -164,7 +164,7 @@
                 <&sensor_rotation>,
                 <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT)>,
                 <&zip_xy_transform (INPUT_TRANSFORM_Y_INVERT)>,
-                <&zip_xy_scaler 1 30>,
+                <&zip_xy_scaler 1 120>,
                 <&zip_xy_to_scroll_mapper>,
                 <&zip_scroll_snap>,
                 <&zip_xy_scaler 0 1>; 
@@ -178,7 +178,7 @@
             input-processors = 
                 <&sensor_rotation>,
                 <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT)>,
-                <&zip_xy_scaler 200 100>, 
+                <&zip_xy_scaler 50 100>,
                 <&xy_to_keys>;
             process-next;
         };
@@ -196,7 +196,7 @@
             input-processors = 
                 <&sensor_rotation>,
                 <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT)>,
-                <&zip_xy_scaler 200 100>, 
+                <&zip_xy_scaler 50 100>,
                 <&xy_to_keys>;
             process-next;
         };
@@ -214,7 +214,7 @@
             input-processors = 
                 <&sensor_rotation>,
                 <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT)>,
-                <&zip_xy_scaler 200 100>, 
+                <&zip_xy_scaler 50 100>,
                 <&xy_to_keys>;
             process-next;
         };
@@ -233,7 +233,7 @@
                 <&sensor_rotation>,
                 <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT)>,
                 <&zip_temp_layer AML 100000>,
-                <&zip_xy_scaler 120 100>; // スケーリング（120/100）
+                <&zip_xy_scaler 30 100>; // スケーリング（30/100）
         };
 
         /* ==========================================================
@@ -245,7 +245,7 @@
                 <&sensor_rotation>,
                 <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT)>,
                 <&zip_temp_layer AML 100000>,
-                <&zip_xy_scaler 120 100>; // スケーリング（120/100）
+                <&zip_xy_scaler 30 100>; // スケーリング（30/100）
         };
 
         /* ==========================================================
@@ -257,7 +257,7 @@
                 <&sensor_rotation>,
                 <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT)>,
                 <&zip_temp_layer AML 100000>,
-                <&zip_xy_scaler 120 100>; // スケーリング（120/100）
+                <&zip_xy_scaler 30 100>; // スケーリング（30/100）
         };
 
         /* ==========================================================
@@ -269,7 +269,7 @@
                 <&sensor_rotation>,
                 <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT)>,
                 <&zip_xy_transform (INPUT_TRANSFORM_Y_INVERT)>,
-                <&zip_xy_scaler 1 30>,
+                <&zip_xy_scaler 1 120>,
                 <&zip_xy_to_scroll_mapper>,
                 <&zip_scroll_snap>,
                 <&zip_xy_scaler 0 1>; 
@@ -284,7 +284,7 @@
                 <&sensor_rotation>,
                 <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT)>,
                 <&zip_xy_transform (INPUT_TRANSFORM_Y_INVERT)>,
-                <&zip_xy_scaler 1 30>,
+                <&zip_xy_scaler 1 120>,
                 <&zip_xy_to_scroll_mapper>,
                 <&zip_scroll_snap>,
                 <&zip_xy_scaler 0 1>; 
@@ -299,7 +299,7 @@
                 <&sensor_rotation>,
                 <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT)>,
                 <&zip_xy_transform (INPUT_TRANSFORM_Y_INVERT)>,
-                <&zip_xy_scaler 1 30>,
+                <&zip_xy_scaler 1 120>,
                 <&zip_xy_to_scroll_mapper>,
                 <&zip_scroll_snap>,
                 <&zip_xy_scaler 0 1>; 
@@ -313,7 +313,7 @@
             input-processors = 
                 <&sensor_rotation>,
                 <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT)>,
-                <&zip_xy_scaler 50 100>; // スケーリング（50/100）
+                <&zip_xy_scaler 12 100>; // スケーリング（12/100 ※厳密には 25 200）
         };
 
         /* ==========================================================
@@ -324,7 +324,7 @@
             input-processors = 
                 <&sensor_rotation>,
                 <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT)>,
-                <&zip_xy_scaler 50 100>; // スケーリング（50/100）
+                <&zip_xy_scaler 12 100>; // スケーリング（12/100 ※厳密には 25 200）
         };
 
         /* ==========================================================
@@ -335,7 +335,7 @@
             input-processors = 
                 <&sensor_rotation>,
                 <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT)>,
-                <&zip_xy_scaler 50 100>; // スケーリング（50/100）
+                <&zip_xy_scaler 12 100>; // スケーリング（12/100 ※厳密には 25 200）
         };
 
         /* ==========================================================
@@ -347,7 +347,7 @@
                 <&sensor_rotation>,
                 <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT)>,
                 <&zip_temp_layer AML 100000>,
-                <&zip_xy_scaler 100 100>; // スケーリング（100/100）
+                <&zip_xy_scaler 25 100>; // スケーリング（25/100）
         };
 
         /* ==========================================================
@@ -359,7 +359,7 @@
                 <&sensor_rotation>,
                 <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT)>,
                 <&zip_temp_layer AML 100000>,
-                <&zip_xy_scaler 100 100>; // スケーリング（100/100）
+                <&zip_xy_scaler 25 100>; // スケーリング（25/100）
         };
 
         /* ==========================================================
@@ -371,7 +371,7 @@
                 <&sensor_rotation>,
                 <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT)>,
                 <&zip_temp_layer AML 100000>,
-                <&zip_xy_scaler 100 100>; // スケーリング（100/100）
+                <&zip_xy_scaler 25 100>; // スケーリング（25/100）
         };
 
         /* ==========================================================
@@ -383,7 +383,7 @@
                 <&sensor_rotation>,
                 <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT)>,
                 <&zip_temp_layer AML 100000>,
-                <&zip_xy_scaler 100 100>; // スケーリング（100/100）
+                <&zip_xy_scaler 25 100>; // スケーリング（25/100）
         };
 
         /* ==========================================================
@@ -395,7 +395,7 @@
                 <&sensor_rotation>,
                 <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT)>,
                 <&zip_temp_layer AML 100000>,
-                <&zip_xy_scaler 100 100>; // スケーリング（100/100）
+                <&zip_xy_scaler 25 100>; // スケーリング（25/100）
         };
 
         /* ==========================================================
@@ -407,7 +407,7 @@
                 <&sensor_rotation>,
                 <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT)>,
                 <&zip_temp_layer AML 100000>,
-                <&zip_xy_scaler 120 100>; // スケーリング（120/100）
+                <&zip_xy_scaler 30 100>; // スケーリング（30/100）
         };
     };
 };
@@ -445,6 +445,7 @@
         reg = <0>;
         spi-max-frequency = <2000000>;
         irq-gpios = <&xiao_d 0 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>;
+        cpi = <2400>; // ← ここでCPIを指定（200刻み）
         // automouse-layer = <AML>; /* 自動マウスレイヤーをAMLに設定 */
         evt-type = <INPUT_EV_REL>;
         x-input-code = <INPUT_REL_X>;
