@@ -74,6 +74,17 @@
 			tap-ms = <50>; // タップ時間
         };
 
+        xy_to_keys1: xy_to_keys1 {
+            compatible = "zmk,input-processor-keybind";
+            #input-processor-cells = <0>;
+            bindings = <&kp RIGHT>, <&kp LEFT>, <&kp UP>, <&kp DOWN>;
+            threshold = <2>; // 方向キーが勝手に入る場合はしきい値を少し上げる
+            mode = <1>;
+            tick = <100>; // ティック間隔
+			wait-ms = <50>; // 待機時間
+			tap-ms = <50>; // タップ時間
+        };
+
         zip_keybind_keys_file: zip_keybind_keys_file {
 			compatible = "zmk,input-processor-keybind";
 			#input-processor-cells = <0>;
@@ -225,15 +236,22 @@
         };
 
         /* ==========================================================
-        Layer 14: ADJW (通常マウス)
+        Layer 14: ADJW (方向キー変換)
         ========================================================== */
         l_adjw {
+            layers = <ADJW>; 
+            input-processors = 
+                <&sensor_rotation>, 
+                <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT)>,
+                <&zip_xy_scaler 100 100>,
+                <&xy_to_keys>;
+            process-next;
+        };
+
+        l_adjw_prevent {
             layers = <ADJW>;
             input-processors = 
-                <&sensor_rotation>,
-                <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT)>,
-                <&zip_temp_layer AML 100000>,
-                <&zip_xy_scaler 30 100>; // スケーリング（30/100）
+                <&zip_xy_scaler 0 1>;
         };
 
         /* ==========================================================
@@ -339,15 +357,22 @@
         };
 
         /* ==========================================================
-        Layer 5: WIN (通常マウス)
+        Layer 5: WIN (方向キー変換)
         ========================================================== */
         l_win {
+            layers = <WIN>; 
+            input-processors = 
+                <&sensor_rotation>, 
+                <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT)>,
+                <&zip_xy_scaler 100 100>,
+                <&xy_to_keys1>;
+            process-next;
+        };
+
+        l_win_prevent {
             layers = <WIN>;
             input-processors = 
-                <&sensor_rotation>,
-                <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT)>,
-                <&zip_temp_layer AML 100000>,
-                <&zip_xy_scaler 25 100>; // スケーリング（25/100）
+                <&zip_xy_scaler 0 1>;
         };
 
         /* ==========================================================
@@ -363,15 +388,22 @@
         };
 
         /* ==========================================================
-        Layer 3: NICL (通常マウス)
+        Layer 3: NICL (方向キー変換)
         ========================================================== */
         l_nicl {
+            layers = <NICL>; 
+            input-processors = 
+                <&sensor_rotation>, 
+                <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT)>,
+                <&zip_xy_scaler 100 100>,
+                <&xy_to_keys1>;
+            process-next;
+        };
+
+        l_nicl_prevent {
             layers = <NICL>;
             input-processors = 
-                <&sensor_rotation>,
-                <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT)>,
-                <&zip_temp_layer AML 100000>,
-                <&zip_xy_scaler 25 100>; // スケーリング（25/100）
+                <&zip_xy_scaler 0 1>;
         };
 
         /* ==========================================================
@@ -387,15 +419,22 @@
         };
 
         /* ==========================================================
-        Layer 1: NIC (通常マウス)
+        Layer 1: NIC (方向キー変換)
         ========================================================== */
         l_nic {
+            layers = <NIC>; 
+            input-processors = 
+                <&sensor_rotation>, 
+                <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT)>,
+                <&zip_xy_scaler 100 100>,
+                <&xy_to_keys1>;
+            process-next;
+        };
+
+        l_nic_prevent {
             layers = <NIC>;
             input-processors = 
-                <&sensor_rotation>,
-                <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT)>,
-                <&zip_temp_layer AML 100000>,
-                <&zip_xy_scaler 25 100>; // スケーリング（25/100）
+                <&zip_xy_scaler 0 1>;
         };
 
         /* ==========================================================
