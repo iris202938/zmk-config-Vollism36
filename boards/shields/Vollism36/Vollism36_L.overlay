@@ -495,7 +495,8 @@
 &zip_temp_layer {
     excluded-positions = <
         19 // RCTRL
-        23 // MB1
+        21 // MB1
+        23 // MB2
         25 // MB1
         27 // MB2
         28 // MB3
