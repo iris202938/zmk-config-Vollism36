@@ -357,22 +357,15 @@
         };
 
         /* ==========================================================
-        Layer 5: WIN (方向キー変換)
+        Layer 5: WIN (低速マウス)
         ========================================================== */
         l_win {
             layers = <WIN>; 
             input-processors = 
-                <&sensor_rotation>, 
+                <&sensor_rotation>,
                 <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT)>,
-                <&zip_xy_scaler 100 100>,
-                <&xy_to_keys1>;
-            process-next;
-        };
-
-        l_win_prevent {
-            layers = <WIN>;
-            input-processors = 
-                <&zip_xy_scaler 0 1>;
+                <&zip_temp_layer AML 100000>,
+                <&zip_xy_scaler 12 100>;
         };
 
         /* ==========================================================
@@ -388,22 +381,15 @@
         };
 
         /* ==========================================================
-        Layer 3: NICL (方向キー変換)
+        Layer 3: NICL (低速マウス)
         ========================================================== */
         l_nicl {
             layers = <NICL>; 
             input-processors = 
-                <&sensor_rotation>, 
+                <&sensor_rotation>,
                 <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT)>,
-                <&zip_xy_scaler 100 100>,
-                <&xy_to_keys1>;
-            process-next;
-        };
-
-        l_nicl_prevent {
-            layers = <NICL>;
-            input-processors = 
-                <&zip_xy_scaler 0 1>;
+                <&zip_temp_layer AML 100000>,
+                <&zip_xy_scaler 12 100>;
         };
 
         /* ==========================================================
@@ -419,22 +405,15 @@
         };
 
         /* ==========================================================
-        Layer 1: NIC (方向キー変換)
+        Layer 1: NIC (低速マウス)
         ========================================================== */
         l_nic {
             layers = <NIC>; 
             input-processors = 
-                <&sensor_rotation>, 
+                <&sensor_rotation>,
                 <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT)>,
-                <&zip_xy_scaler 100 100>,
-                <&xy_to_keys1>;
-            process-next;
-        };
-
-        l_nic_prevent {
-            layers = <NIC>;
-            input-processors = 
-                <&zip_xy_scaler 0 1>;
+                <&zip_temp_layer AML 100000>,
+                <&zip_xy_scaler 12 100>;
         };
 
         /* ==========================================================
