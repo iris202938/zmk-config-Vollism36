@@ -41,6 +41,9 @@ manifest:
     - name: zmk-scroll-snap
       remote: kot149
       revision: v1
+    - name: zmk-layout-shift
+      remote: kot149
+      revision: v2
   self:
     path: config
     

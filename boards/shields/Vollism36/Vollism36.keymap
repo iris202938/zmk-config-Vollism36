@@ -6,6 +6,17 @@
     #include <dt-bindings/zmk/pointing.h>
     #include <behaviors/rgbled_widget.dtsi>  // led制御
     #include <input/processors.dtsi>
+    #include <layout_shift_kp_override.dtsi>
+
+    &tog_ls {
+        layout-maps = <&layout_shift_map_us_to_jis>;
+    };
+    &tog_ls_on {
+        layout-maps = <&layout_shift_map_us_to_jis>;
+    };
+    &tog_ls_off {
+        layout-maps = <&layout_shift_map_us_to_jis>;
+    };
 
     #define ZMK_POINTING_DEFAULT_MOVE_VAL 600
     #define ZMK_POINTING_DEFAULT_SCRL_VAL 10
@@ -3514,6 +3525,18 @@
                     , <&kp  INT5>
                     , <&kp  LANG2>;
             };
+            layout_shift_jis_on: layout_shift_jis_on {
+                compatible = "zmk,behavior-macro";
+                label = "layout_shift_jis_on";
+                #binding-cells = <0>;
+                bindings = <&tog_ls_on>;
+            };
+            layout_shift_jis_off: layout_shift_jis_off {
+                compatible = "zmk,behavior-macro";
+                label = "layout_shift_jis_off";
+                #binding-cells = <0>;
+                bindings = <&tog_ls_off>;
+            };
             bt0_lQWE: bt0_lQWE { // Bluetoothプロファイル0を選択し、レイヤーQWEを有効化
                 compatible = "zmk,behavior-macro";
                 #binding-cells = <0>;
@@ -5455,7 +5478,7 @@
             // +---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------
                 &mt_s LSHFT F11 &kp F12         &kp C_MUTE      &kp C_VOL_DN    &kp C_VOL_UP                                    &kp CAPS        &kp PSCRN       &kp SLCK        &kp PAUSE_BREAK &kp LS(UP)
                 &kp LCTRL       &usb_lCAD       &bt3_lCAD       &kp LS(RIGHT)                                   &kp G           &kp INT5        &file_r         &pr_pg          &nx_pg          &file_f
-                &bt0_lQWE       &bt1_lLIN       &bt2_lLIN       &kp K_APP                                       &kp LS(LEFT)    &kp LS(DOWN) &kp LS(LG(LEFT)) &kp LS(LA(LEFT)) &kp LS(LA(RIGHT)) &mt_S_G_RIGHT LGUI 0
+                &bt0_lQWE       &bt1_lNICL      &bt2_lNICL      &kp K_APP                                       &kp LS(LEFT)    &kp LS(DOWN) &kp LS(LG(LEFT)) &kp LS(LA(LEFT)) &kp LS(LA(RIGHT)) &mt_S_G_RIGHT LGUI 0
                                                                 &to QWE         &sk_alt         &trans          &trans          &sk_gui	        &to CAD
                 >;
             };
@@ -5465,7 +5488,7 @@
             // +---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------
                 &mt_s LSHFT F11 &kp F12         &kp C_MUTE      &kp C_VOL_DN    &kp C_VOL_UP                                    &kp CAPS        &kp PSCRN       &kp SLCK        &kp PAUSE_BREAK &kp LS(UP)
                 &kp LCTRL       &usb_lCAD       &bt3_lCAD       &kp LS(RIGHT)                                   &kp G           &kp INT5        &file_r         &pr_pg          &nx_pg          &file_f
-                &bt0_lQWE       &bt1_lLIN       &bt2_lLIN       &kp K_APP                                       &kp LS(LEFT)    &kp LS(DOWN)    &kp LS(HOME) &kp LS(LC(LEFT)) &kp LS(LC(RIGHT)) &mt_S_END LALT 0
+                &bt0_lQWE       &bt1_lNICL      &bt2_lNICL      &kp K_APP                                       &kp LS(LEFT)    &kp LS(DOWN)    &kp LS(HOME) &kp LS(LC(LEFT)) &kp LS(LC(RIGHT)) &mt_S_END LALT 0
                                                                 &to QWE         &sk_gui         &trans          &trans          &sk_alt	        &to CAD
                 >;
             };
@@ -5475,7 +5498,7 @@
             // +---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------
                 &mt_s LSHFT F11 &kp F12         &kp C_MUTE      &kp C_VOL_DN    &kp C_VOL_UP                                    &kp CAPS        &kp PSCRN       &kp SLCK        &kp PAUSE_BREAK &kp LS(UP)
                 &kp LCTRL       &usb_lCAD       &bt3_lCAD       &kp LS(RIGHT)                                   &kp G           &kp INT5        &file_r         &pr_pg          &nx_pg          &file_f
-                &bt0_lQWE       &bt1_lLIN       &bt2_lLIN       &kp K_APP                                       &kp LS(LEFT)    &kp LS(DOWN)    &kp LS(HOME) &kp LS(LC(LEFT)) &kp LS(LC(RIGHT)) &mt_S_END LALT 0
+                &bt0_lQWE       &bt1_lNICL      &bt2_lNICL      &kp K_APP                                       &kp LS(LEFT)    &kp LS(DOWN)    &kp LS(HOME) &kp LS(LC(LEFT)) &kp LS(LC(RIGHT)) &mt_S_END LALT 0
                                                                 &to QWE         &sk_gui         &trans          &trans          &sk_alt	        &to CAD
                 >;
             };
@@ -5555,7 +5578,7 @@
             // +---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------
                 &trans          &trans          &trans          &trans          &trans                                          &trans          &trans          &trans          &trans          &trans
                 &trans          &trans          &trans          &trans                                          &trans          &trans          &trans          &trans          &trans          &kp RCTRL
-                &trans          &trans          &trans          &mkp MB1                                        &trans          &mkp MB1        &trans          &mkp MB3        &mkp MB2        &mt_s LALT SLASH
+                &trans          &mkp MB1        &trans          &mkp MB2                                        &trans          &mkp MB1        &trans          &mkp MB3        &mkp MB2        &mt_s LALT SLASH
                                                 &trans          &trans          &mt LCTRL SPACE &trans          &trans          &kp RSHFT       &trans
                 >;
             };
@@ -5565,7 +5588,7 @@
             // +---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------
                 &clear_mods     &bootloader     &kp INT3        &kp INT6        &mkp MB2                                        &bt BT_CLR_ALL  &m_hi_con   	&kp GRAVE       &bootloader     &sys_reset
                 &kp LC(LG(T))   &kp LC(LG(C))   &kp LC(LG(P))   &kp LC(LG(G))                                   &trans          &trans          &kp LC(LG(E))   &kp LC(LG(A))   &kp LC(LG(L))   &kp LC(LG(X))
-                &bt BT_SEL 0    &bt BT_SEL 1    &bt BT_SEL 2    &bt BT_SEL 3                                    &to CAD         &bootloader     &bt4_lLIN       &kp TILDE       &kp TILDE2      &kp K_CALC
+                &bt BT_SEL 0    &bt BT_SEL 1    &bt BT_SEL 2    &bt BT_SEL 3                                    &to CAD         &bootloader     &bt4_lLIN       &kp TILDE       &kp TILDE2      &tog_ls
                                                                 &trans          &mkp MB3        &mkp MB1        &bt BT_CLR      &kp LA(LG(G))   &trans
                 >;
             };
