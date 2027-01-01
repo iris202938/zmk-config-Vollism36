@@ -209,6 +209,54 @@
                 layers = <RSE RSEL RSEW>;
                 timeout-ms = <80>;
             };
+            combo_LEFT {
+                timeout-ms = <50>;
+                key-positions = <15 20>;
+                layers = <LWR LWRL LWRW>;
+                bindings = <&macro_LEFT>;
+            };
+            combo_DOWN {
+                timeout-ms = <50>;
+                key-positions = <16 20>;
+                layers = <LWR LWRL LWRW>;
+                bindings = <&macro_DOWN>;
+            };
+            combo_UP {
+                timeout-ms = <50>;
+                key-positions = <17 20>;
+                layers = <LWR LWRL LWRW>;
+                bindings = <&macro_UP>;
+            };
+            combo_RIGHT {
+                timeout-ms = <50>;
+                key-positions = <18 20>;
+                layers = <LWR LWRL LWRW>;
+                bindings = <&macro_RIGHT>;
+            };
+            combo_SUMITUKI {
+                timeout-ms = <50>;
+                key-positions = <15 20>;
+                layers = <RSE RSEL RSEW>;
+                bindings = <&macro_SUMITUKI>;
+            };
+            combo_KUROMARU {
+                timeout-ms = <50>;
+                key-positions = <16 20>;
+                layers = <RSE RSEL RSEW>;
+                bindings = <&macro_KUROMARU>;
+            };
+            combo_SHIKAKU {
+                timeout-ms = <50>;
+                key-positions = <17 20>;
+                layers = <RSE RSEL RSEW>;
+                bindings = <&macro_SHIKAKU>;
+            };
+            combo_CHECK {
+                timeout-ms = <50>;
+                key-positions = <18 20>;
+                layers = <RSE RSEL RSEW>;
+                bindings = <&macro_CHECK>;
+            };
             combo_LGUI_LCTRL {
                 bindings = <&LGUI_LCTRL>;
                 key-positions = <10 20>;
@@ -2274,6 +2322,54 @@
             label = "macro_XO";
             #binding-cells = <0>;
             bindings = <&kp X>, <&kp O>;
+            };
+            macro_LEFT: macro_LEFT {
+                compatible = "zmk,behavior-macro";
+                label = "macro_LEFT";
+                #binding-cells = <0>;
+                bindings = <&kp Z>, <&kp H>;
+            };
+            macro_DOWN: macro_DOWN {
+                compatible = "zmk,behavior-macro";
+                label = "macro_DOWN";
+                #binding-cells = <0>;
+                bindings = <&kp Z>, <&kp J>;
+            };
+            macro_UP: macro_UP {
+                compatible = "zmk,behavior-macro";
+                label = "macro_UP";
+                #binding-cells = <0>;
+                bindings = <&kp Z>, <&kp K>;
+            };
+            macro_RIGHT: macro_RIGHT {
+                compatible = "zmk,behavior-macro";
+                label = "macro_RIGHT";
+                #binding-cells = <0>;
+                bindings = <&kp Z>, <&kp L>;
+            };
+            macro_SUMITUKI: macro_SUMITUKI {
+                compatible = "zmk,behavior-macro";
+                label = "macro_SUMITUKI";
+                #binding-cells = <0>;
+                bindings = <&kp S>, <&kp U>, <&kp M>, <&kp I>, <&kp T>, <&kp U>, <&kp K>, <&kp I>;
+            };
+            macro_KUROMARU: macro_KUROMARU {
+                compatible = "zmk,behavior-macro";
+                label = "macro_KUROMARU";
+                #binding-cells = <0>;
+                bindings = <&kp K>, <&kp U>, <&kp R>, <&kp O>, <&kp M>, <&kp A>, <&kp R>, <&kp U>;
+            };
+            macro_SHIKAKU: macro_SHIKAKU {
+                compatible = "zmk,behavior-macro";
+                label = "macro_SHIKAKU";
+                #binding-cells = <0>;
+                bindings = <&kp S>, <&kp H>, <&kp I>, <&kp K>, <&kp A>, <&kp K>, <&kp U>;
+            };
+            macro_CHECK: macro_CHECK {
+                compatible = "zmk,behavior-macro";
+                label = "macro_CHECK";
+                #binding-cells = <0>;
+                bindings = <&kp C>, <&kp H>, <&kp E>, <&kp X>, <&kp T>, <&kp S>, <&kp U>;
             };
             // LANG1用のHold-Tap: ホールドで指定Layer, タップでマクロ(t_lang1)
             ht_lg1: ht_lg1 {
