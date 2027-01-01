@@ -3636,37 +3636,37 @@
             bt0_lQWE: bt0_lQWE { // Bluetoothプロファイル0を選択し、レイヤーQWEを有効化
                 compatible = "zmk,behavior-macro";
                 #binding-cells = <0>;
-                bindings = <&to QWE &out OUT_BLE &bt BT_SEL 0 &to QWE>;
+                bindings = <&to QWE &out OUT_BLE &bt BT_SEL 0 &to QWE &tog_ls_off>;
             };
             bt0_lNIC: bt0_lNIC { // Bluetoothプロファイル0を選択し、レイヤーNICを有効化
                 compatible = "zmk,behavior-macro";
                 #binding-cells = <0>;
-                bindings = <&to QWE &out OUT_BLE &bt BT_SEL 0 &to NIC>;
+                bindings = <&to QWE &out OUT_BLE &bt BT_SEL 0 &to NIC &tog_ls_off>;
             };
             bt1_lLIN: bt1_lLIN { // Bluetoothプロファイル1を選択し、レイヤーLINを有効化
                 compatible = "zmk,behavior-macro";
                 #binding-cells = <0>;
-                bindings = <&to QWE &out OUT_BLE &bt BT_SEL 1 &to LIN>;
+                bindings = <&to QWE &out OUT_BLE &bt BT_SEL 1 &to LIN &tog_ls_off>;
             };
             bt1_lNIC: bt1_lNIC { // Bluetoothプロファイル1を選択し、レイヤーNICを有効化
                 compatible = "zmk,behavior-macro";
                 #binding-cells = <0>;
-                bindings = <&to QWE &out OUT_BLE &bt BT_SEL 1 &to NIC>;
+                bindings = <&to QWE &out OUT_BLE &bt BT_SEL 1 &to NIC &tog_ls_off>;
             };
             bt1_lNICL: bt1_lNICL { // Bluetoothプロファイル1を選択し、レイヤーNICLを有効化
                 compatible = "zmk,behavior-macro";
                 #binding-cells = <0>;
-                bindings = <&to QWE &out OUT_BLE &bt BT_SEL 1 &to NICL>;
+                bindings = <&to QWE &out OUT_BLE &bt BT_SEL 1 &to NICL &tog_ls_off>;
             };
             bt1_lWIN: bt1_lWIN { // Bluetoothプロファイル1を選択し、レイヤーWINを有効化
                 compatible = "zmk,behavior-macro";
                 #binding-cells = <0>;
-                bindings = <&to QWE &out OUT_BLE &bt BT_SEL 1 &to WIN>;
+                bindings = <&to QWE &out OUT_BLE &bt BT_SEL 1 &to WIN &tog_ls_off>;
             };
             bt2_lLIN: bt2_lLIN { // Bluetoothプロファイル2を選択し、レイヤーLINを有効化
                 compatible = "zmk,behavior-macro";
                 #binding-cells = <0>;
-                bindings = <&to QWE &out OUT_BLE &bt BT_SEL 2 &to LIN>;
+                bindings = <&to QWE &out OUT_BLE &bt BT_SEL 2 &to LIN &tog_ls_off>;
             };
             bt2_lWIN: bt2_lWIN { // Bluetoothプロファイル2を選択し、レイヤーWINを有効化
                 compatible = "zmk,behavior-macro";
@@ -3676,57 +3676,57 @@
             bt2_lNICL: bt2_lNICL { // Bluetoothプロファイル2を選択し、レイヤーNICLを有効化
                 compatible = "zmk,behavior-macro";
                 #binding-cells = <0>;
-                bindings = <&to QWE &out OUT_BLE &bt BT_SEL 2 &to NICL>;
+                bindings = <&to QWE &out OUT_BLE &bt BT_SEL 2 &to NICL &tog_ls_off>;
             };
             bt3_lLIN: bt3_lLIN { // Bluetoothプロファイル3を選択し、レイヤーLINを有効化
                 compatible = "zmk,behavior-macro";
                 #binding-cells = <0>;
-                bindings = <&to QWE &out OUT_BLE &bt BT_SEL 3 &to LIN>;
+                bindings = <&to QWE &out OUT_BLE &bt BT_SEL 3 &to LIN &tog_ls_on>;
             };
             bt3_lCAD: bt3_lCAD { // Bluetoothプロファイル3を選択し、レイヤーCADを有効化
                 compatible = "zmk,behavior-macro";
                 #binding-cells = <0>;
-                bindings = <&to QWE &out OUT_BLE &bt BT_SEL 3 &to CAD>;
+                bindings = <&to QWE &out OUT_BLE &bt BT_SEL 3 &to CAD &tog_ls_on>;
             };
             bt3_lWIN: bt3_lWIN { // Bluetoothプロファイル3を選択し、レイヤーWINを有効化
                 compatible = "zmk,behavior-macro";
                 #binding-cells = <0>;
-                bindings = <&to QWE &out OUT_BLE &bt BT_SEL 3 &to WIN>;
+                bindings = <&to QWE &out OUT_BLE &bt BT_SEL 3 &to WIN &tog_ls_on>;
             };
             bt3_lNICL: bt3_lNICL { // Bluetoothプロファイル3を選択し、レイヤーNICLを有効化
                 compatible = "zmk,behavior-macro";
                 #binding-cells = <0>;
-                bindings = <&to QWE &out OUT_BLE &bt BT_SEL 3 &to NICL>;
+                bindings = <&to QWE &out OUT_BLE &bt BT_SEL 3 &to NICL &tog_ls_on>;
             };
             bt4_lNIC: bt4_lNIC { // Bluetoothプロファイル4を選択し、レイヤーNICを有効化
                 compatible = "zmk,behavior-macro";
                 #binding-cells = <0>;
-                bindings = <&to QWE &out OUT_BLE &bt BT_SEL 4 &to NIC>;
+                bindings = <&to QWE &out OUT_BLE &bt BT_SEL 4 &to NIC &tog_ls_on>;
             };
             bt4_lLIN: bt4_lLIN { // Bluetoothプロファイル4を選択し、レイヤーLINを有効化
                 compatible = "zmk,behavior-macro";
                 #binding-cells = <0>;
-                bindings = <&to QWE &out OUT_BLE &bt BT_SEL 4 &to LIN>;
+                bindings = <&to QWE &out OUT_BLE &bt BT_SEL 4 &to LIN &tog_ls_on>;
             };
             bt4_lNICL: bt4_lNICL { // Bluetoothプロファイル4を選択し、レイヤーNICLを有効化
                 compatible = "zmk,behavior-macro";
                 #binding-cells = <0>;
-                bindings = <&to QWE &out OUT_BLE &bt BT_SEL 4 &to NICL>;
+                bindings = <&to QWE &out OUT_BLE &bt BT_SEL 4 &to NICL &tog_ls_on>;
             };
             usb_lLIN: usb_lLIN { // USB接続を選択し、レイヤーLINを有効化
                 compatible = "zmk,behavior-macro";
                 #binding-cells = <0>;
-                bindings = <&to QWE &out OUT_USB &to LIN>;
+                bindings = <&to QWE &out OUT_USB &to LIN &tog_ls_on>;
             };
             usb_lCAD: usb_lCAD { // USB接続を選択し、レイヤーCADを有効化
                 compatible = "zmk,behavior-macro";
                 #binding-cells = <0>;
-                bindings = <&to QWE &out OUT_USB &to CAD>;
+                bindings = <&to QWE &out OUT_USB &to CAD &tog_ls_on>;
             };
             usb_lWIN: usb_lWIN { // USB接続を選択し、レイヤーWINを有効化
                 compatible = "zmk,behavior-macro";
                 #binding-cells = <0>;
-                bindings = <&to QWE &out OUT_USB &to WIN>;
+                bindings = <&to QWE &out OUT_USB &to WIN &tog_ls_on>;
             };
 
             // =========================================================================
@@ -5542,30 +5542,30 @@
             RSE {
                 bindings = <
             // +---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------
-                &mt_s LSHFT F1  &kp F2          &kp F3          &kp F4          &kp F5         		         		            &kp F6          &kp F7    	    &kp F8          &kp F9          &mt_s RSHFT F10
+                &mt_s LSHFT F1  &kp F2          &kp F3          &kp F4          &kp F5         		         		            &kp F6          &kp F7    	    &kp F8          &kp F9          &mt_s LSHFT F10
                 &macro_JPN1     &macro_JPN2	    &macro_JPN3     &macro_JPN4                                     &macro_JPN5	    &macro_JPN6     &macro_JPN7     &macro_JPN8	    &macro_JPN9     &macro_JPN0
                 &mt_s LALT INT1 &kp BSLH        &kp INT3        &kp SLASH   		     		                &kp ASTRK       &kp MINUS       &kp PLUS  	    &kp LBKT        &kp RBKT        &mt_cmd_v LGUI 0
-                                                                &kp LSHFT       &kp SPACE       &ht_lg2 ADJ 0   &trans          &sk_ctrl        &kp RSHFT
+                                                                &kp LSHFT       &kp SPACE       &ht_lg2 ADJ 0   &trans          &sk_ctrl        &kp LSHFT
                 >;
             };
 
             RSEL {
                 bindings = <
             // +---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------
-                &mt_s LSHFT F1  &kp F2          &kp F3          &kp F4          &kp F5         		         		            &kp F6          &kp F7    	    &kp F8          &kp F9          &mt_s RSHFT F10
+                &mt_s LSHFT F1  &kp F2          &kp F3          &kp F4          &kp F5         		         		            &kp F6          &kp F7    	    &kp F8          &kp F9          &mt_s LSHFT F10
                 &mt_s LCTRL N1  &kp N2          &kp N3          &kp N4      		     		                &kp N5          &kp N6          &kp N7    	    &kp N8          &kp N9          &mt_s RCTRL N0
                 &mt_s LGUI INT1 &kp BSLH        &kp INT3        &kp SLASH   		     		                &kp ASTRK       &kp MINUS       &kp PLUS  	    &kp LBKT        &kp RBKT        &mt_ctrl_v LALT 0
-                                                                &kp LSHFT       &kp SPACE       &ht_it5 ADJL 0  &trans          &sk_ctrl        &kp RSHFT
+                                                                &kp LSHFT       &kp SPACE       &ht_it5 ADJL 0  &trans          &sk_ctrl        &kp LSHFT
                 >;
             };
 
             RSEW {
                 bindings = <
             // +---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------
-                &mt_s LSHFT F1  &kp F2          &kp F3          &kp F4          &kp F5         		         		            &kp F6          &kp F7    	    &kp F8          &kp F9          &mt_s RSHFT F10
+                &mt_s LSHFT F1  &kp F2          &kp F3          &kp F4          &kp F5         		         		            &kp F6          &kp F7    	    &kp F8          &kp F9          &mt_s LSHFT F10
                 &mt_s LCTRL N1  &kp N2          &kp N3          &kp N4      		     		                &kp N5          &kp N6          &kp N7    	    &kp N8          &kp N9          &mt_s RCTRL N0
                 &mt_s LGUI INT1 &kp BSLH        &kp INT3        &kp SLASH   		     		                &kp ASTRK       &kp MINUS       &kp PLUS  	    &kp LBKT        &kp RBKT        &mt_ctrl_v LALT 0
-                                                                &kp LSHFT       &kp SPACE       &htC_it5 ADJW 0 &trans          &sk_ctrl        &kp RSHFT
+                                                                &kp LSHFT       &kp SPACE       &htC_it5 ADJW 0 &trans          &sk_ctrl        &kp LSHFT
                 >;
             };
 
